@@ -1,6 +1,6 @@
 ## Hi there 👋,  I am the letter D. 
 
-- 👨‍💻 Aspiring Software Engineer
+- 👨‍💻 Aspiring Software Engineer for Embedded Systems
 - 📕 Studying Computer Science Major in Software Technology at De La Salle University
 - 🤖 Interested in Human-Computer Interactions, Machine Learning, Embedded Systems, and Graphics Programming as a field.
 - 🪴 Learning Low-level computing and Computer Architecture 
