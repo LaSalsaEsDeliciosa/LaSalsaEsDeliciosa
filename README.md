@@ -2,7 +2,7 @@
 
 - 👨‍💻 Aspiring Software Engineer
 - 📕 Studying Computer Science Major in Software Technology at De La Salle University
-- 🤖 Interested in Human-Computer Interactions, Machine Learning, and Graphics Programming as a field.
+- 🤖 Interested in Human-Computer Interactions, Machine Learning, Embedded Systems, and Graphics Programming as a field.
 - 🪴 Learning Low-level computing and Computer Architecture 
 - 🔭 Working on my personal portfolio website
 
